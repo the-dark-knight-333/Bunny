@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        /* LOGIN PAGE */
+        #login {
+            background: linear-gradient(135deg, #1d2671, #c33764);
+            color: white;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        input {
+            padding: 12px;
+            border-radius: 10px;
+            border: none;
+            width: 200px;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 12px 20px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 10px;
+            background: #ff4d6d;
+            color: white;
+            font-size: 16px;
+        }
+
+        /* BIRTHDAY PAGE */
+        #birthday {
+            display: none;
+            background: linear-gradient(270deg, #ff6a00, #ee0979, #00c9ff, #92fe9d);
+            background-size: 800% 800%;
+            animation: gradientMove 10s ease infinite;
+            min-height: 100vh;
+            color: white;
+            padding: 30px;
+        }
+
+        @keyframes gradientMove {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        h1 {
+            font-size: 38px;
+            margin-top: 30px;
+        }
+
+        .message {
+            font-size: 18px;
+            margin: 25px 15px;
+            line-height: 1.8;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 15px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- 🔐 LOGIN -->
+<div id="login">
+    <h2>Only for you... 🔐</h2>
+    <p>Enter the date that still matters ❤️</p>
+
+    <input type="password" id="code" placeholder="Enter code">
+    <br>
+    <button onclick="unlock()">Unlock</button>
+</div>
+
+<!-- 🎉 BIRTHDAY -->
+<div id="birthday">
+
+    <h1>🎉 Happy Birthday Bunny 🐰🎂</h1>
+
+    <div class="message">
+        Time moved the way it always does… forward. <br><br>
+
+        But some parts of me never really followed. <br><br>
+
+        There were days I almost reached out…  
+        not because I didn’t know how things ended,  
+        but because a part of me still remembered how it felt when they hadn’t. <br><br>
+
+        I got used to not having you around…  
+        just never to it feeling normal. <br><br>
+
+        It wasn’t about going back…  
+        it was about how easily we could’ve stayed,  
+        if things had been just a little different. <br><br>
+
+        I don’t hold onto the past…  
+        but I never completely let go of what it meant.
+    </div>
+
+    <div class="footer">
+        Anyway… I hope life is being kind to you ✨
+    </div>
+
+</div>
+
+<script>
+function unlock() {
+    var entered = document.getElementById("code").value.trim();
+    if (entered == "1805") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("birthday").style.display = "block";
+    } else {
+        alert("Wrong passcode 😏");
+    }
+}
+</script>
+
+</body>
+</html>
